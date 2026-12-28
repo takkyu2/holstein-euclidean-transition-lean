@@ -1,0 +1,6 @@
+NumPy 1.26.4 SciPy 1.11.4 deterministic, no seed
+occupation vs determinant: 12 max residual 1.46554e-14
+d 2 cells 16 cut edges 24 raw error 1.06965e-14 doubled relative error 2.09858e-14
+  signed square relative error 1.43619e-08 smallest eigenvalue 8.05267e-06 Schwarz fraction 0.000722026
+d 3 cells 64 cut edges 180 raw error 3.20488e-13 doubled relative error 7.26907e-14
+  signed square relative error 2.53646e-09 smallest eigenvalue 8.40883e+13 Schwarz fraction 5.85809e-34

@@ -1,0 +1,8 @@
+L=3 d=2  colors=3  angles=2  max-errors in log weight
+complete=19683 partial=262144 with disagreements=259818
+K=    4.0 bias=-0.50000000 rate=3.8880000 min_loss_per_edge=4.052764159
+K=    4.0 bias= 0.61613083 rate=3.8880000 min_loss_per_edge=4.086551082
+K=    4.0 bias= 1.50000000 rate=3.8880000 min_loss_per_edge=4.657960353
+K=15000.0 bias=-0.50000000 rate=14999.9199999 min_loss_per_edge=15000.052764073
+K=15000.0 bias= 0.61613083 rate=14999.9199999 min_loss_per_edge=15000.086551024
+K=15000.0 bias= 1.50000000 rate=14999.9199999 min_loss_per_edge=15000.657960353

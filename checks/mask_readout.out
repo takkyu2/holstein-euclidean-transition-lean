@@ -1,0 +1,4 @@
+period fixture m=1 d=1 L=3 K=0 N=3. Sweep over all 27 specified colors.
+tilt=-0.62 normalized_max_color_error=2.48330e-15 bare_pair=8.537311222e-05 pair_error=7.92069e-19
+tilt=+0.00 normalized_max_color_error=3.28832e-15 bare_pair=8.539788954e-05 pair_error=3.03983e-19
+tilt=+0.42 normalized_max_color_error=1.35688e-15 bare_pair=7.837974667e-05 pair_error=1.57622e-20

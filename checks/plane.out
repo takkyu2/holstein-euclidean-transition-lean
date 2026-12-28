@@ -1,0 +1,17 @@
+python 3.12.3 numpy 1.26.4 no randomness
+pin=last source=(1,1) all targets, winding and dual cut 12
+L= 4 k=0.125 phase_err=2.401e-14 relative_err=1.332e-15 zero_only_relative_err=0.98374775
+L= 4 k=0.25 phase_err=2.401e-14 relative_err=1.110e-15 zero_only_relative_err=0.059226617
+L= 4 k=1 phase_err=2.401e-14 relative_err=2.220e-16 zero_only_relative_err=2.1402304e-08
+L= 6 k=0.125 phase_err=7.103e-14 relative_err=1.332e-15 zero_only_relative_err=0.98374775
+L= 6 k=0.25 phase_err=7.103e-14 relative_err=8.882e-16 zero_only_relative_err=0.059226617
+L= 6 k=1 phase_err=7.103e-14 relative_err=4.441e-16 zero_only_relative_err=2.1402304e-08
+L=10 k=0.125 phase_err=1.137e-13 relative_err=2.776e-15 zero_only_relative_err=0.98374775
+L=10 k=0.25 phase_err=1.137e-13 relative_err=1.332e-15 zero_only_relative_err=0.059226617
+L=10 k=1 phase_err=1.137e-13 relative_err=6.661e-16 zero_only_relative_err=2.1402305e-08
+opposite L=  16 k=0.125 full=0.00640472888 absolute_omission=0.00630063764 relative_omission=0.983747752
+opposite L=  64 k=0.125 full=0.00110060154 absolute_omission=0.00108271429 relative_omission=0.983747752
+opposite L= 256 k=0.125 full=0.000188438367 absolute_omission=0.00018537582 relative_omission=0.983747752
+opposite L=1024 k=0.125 full=3.22559142e-05 absolute_omission=3.17316831e-05 relative_omission=0.983747752
+clock L=8 configurations=1024 inside_edges=3 ordered_disconnected=3852 touching_free=528 exact_errors=0
+forbidden bridge correlation change 0.333333333333

@@ -1,0 +1,10 @@
+numpy 1.26.4 scipy 1.11.4
+m c h R tilt angles 2 0.114 6.83 0.53 (0.29+0.33j) [0.47, -0.13]
+opposite k 0 direct 0.6841570635+0.5731610706j shared err 2.2204e-16 mode err 1.2413e-16 independent bias 0
+opposite k 1 direct 0.5396526999+0.3616163252j shared err 1.2413e-16 mode err 1.2413e-16 independent bias 5.5511e-17
+opposite k 2 direct 0.7371736456+0.441457423j shared err 2.0015e-16 mode err 3.3422e-16 independent bias 0.16437
+opposite k 3 direct 1.16129732+0.6235214959j shared err 2.2204e-16 mode err 2.3162e-16 independent bias 0.49194
+same k 0 direct 0.6841570635+0.5731610706j shared err 2.2204e-16 mode err 1.2413e-16 independent bias 0
+same k 1 direct 0.790082013+0.7380769159j shared err 1.5701e-16 mode err 1.2413e-16 independent bias 1.5701e-16
+same k 2 direct 1.170189421+1.136051909j shared err 4.9651e-16 mode err 3.3422e-16 independent bias 0.16867
+same k 3 direct 1.90812042+1.804005983j shared err 6.2804e-16 mode err 2.3162e-16 independent bias 0.52763

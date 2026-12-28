@@ -1,0 +1,5 @@
+numpy 1.26.4 scipy 1.11.4
+m N u w twist 2 7 0.33 0.83 (0.41-0.15j)
+[2, 2, 0] relative max error 3.90741e-16
+[2, 2, 2] relative max error 1.2501
+[1, 1, 0] relative max error 0.75

@@ -1,0 +1,10 @@
+numpy 1.26.4 seed 451207
+d=2 L=5 trials=64 compact=32 min energy/mass=9.67221231
+d=2 L=6 trials=64 compact=32 min energy/mass=15.08069856
+d=2 L=11 trials=64 compact=32 min energy/mass=11.01162018
+d=2 L=12 trials=64 compact=32 min energy/mass=13.88129286
+d=3 L=5 trials=64 compact=32 min energy/mass=9.95009681
+d=3 L=6 trials=64 compact=32 min energy/mass=11.12327279
+d=3 L=11 trials=64 compact=32 min energy/mass=10.81526821
+d=3 L=12 trials=64 compact=32 min energy/mass=10.59643197
+512 curl and period reconstructions exact

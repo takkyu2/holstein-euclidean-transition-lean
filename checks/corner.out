@@ -1,0 +1,8 @@
+HH.Z8.large_jump (d : ℕ) (hd : 2 ≤ d) (v : d ≤ 3) (c : ℝ) (hc : 1000000 ≤ c) : LargeJump d c
+'HH.Z8.large_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.thermodynamic_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Shard.periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Sew.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Lock.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Replica.duet_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.maxwell' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+NumPy 1.26.4 SciPy 1.11.4 deterministic, no seed
+spinless cut, minimum Gram eigenvalue, difference ratio 0.2170038059 0.024894616295
+independent doubled blocks, left False error 3.5788224493e-15
+independent doubled blocks, left True error 3.5788224493e-15
+spinful K=0 physical t, relative errors for two amplitudes, multiplicity residual
+0.1 0.0013071674431 0.017818731934 4.4408920985e-16
+0.02 5.3114051053e-05 0.00076046657238 4.4408920985e-16
+0.004 2.1259436337e-06 3.0502141464e-05 2.2204460493e-16
+spinful K=0 LL t, relative errors for two amplitudes, multiplicity residual
+0.1 0.0013029553526 0.016221328894 8.881784197e-16
+0.02 5.2714049905e-05 0.00067577802338 4.4408920985e-16
+0.004 2.1095429154e-06 2.7076169623e-05 0
+spinful K=0 RR t, relative errors for two amplitudes, multiplicity residual
+0.1 0.0013029553526 0.016221328894 8.881784197e-16
+0.02 5.2714049905e-05 0.00067577802338 4.4408920985e-16
+0.004 2.1095429048e-06 2.7076169657e-05 0

@@ -1,0 +1,9 @@
+numpy 1.26.4 alpha 1.001 radius 1e-06
+tau=1 curvature/k in [1,1]
+tau=10 curvature/k in [0.999999999967,0.999999999967]
+tau=1000 curvature/k in [0.999999666378,0.999999906229]
+tau=100000 curvature/k in [0.999017817164,1]
+tau=1 max |log lift + K W|=8.604e-16
+tau=2 max |log lift + K W|=8.882e-16
+tau=4 max |log lift + K W|=3.553e-15
+tau=8 max |log lift + K W|=1.421e-14

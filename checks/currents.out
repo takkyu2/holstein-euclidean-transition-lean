@@ -1,0 +1,6 @@
+NumPy 1.26.4 SciPy 1.11.4 deterministic, no seed
+d L m K up down t beta 2 4 1 0 1 1 0.54 3.5
+current convention: oriented pair phase, electron half-angle
+cycle seam transverse gradient edge0 edge17 0.00585425265367 0.00585425265367 0.00405034885328 -4.4408920985e-16 0.0040599275592 0.0040599275592
+mixed exact numerical error 5.3530537521275304e-05 5.353051335532655e-05 2.416594876248346e-11
+complex gauge check real imag error 0.9998808569158874 0.00020164560605450004 3.3308469570733063e-16

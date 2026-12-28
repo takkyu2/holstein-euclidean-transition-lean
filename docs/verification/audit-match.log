@@ -1,0 +1,14 @@
+Axioms and Audit match
+All 60 anchors match the incremental check
+Corner matches
+Challenge matches
+fefd705557656c7ff3bdd646f435e88c6a8e739974f868699e6a21bd8dc3b99a  checks/z8all-axioms.out
+1980652cb7584ca5c1062e83b472eaf6a7fc32d1c0907e5bc2d5ba719b1ab7cb  checks/z8all-challenge.out
+ed77e8e0a1c47dfd13e04c67b4f7f6dd52cbb7ee086f694e88143b22a3681bbb  checks/z8all-corner.out
+2deb1cce43c0e3f8ba6a7512521fc8683c11317e419703fee56f9ab15cbcad32  checks/z8all-export-audit.out
+207416c47293317ff1067a5a7420d59e2edb87807588da1da848c4b98652f4be  checks/export_audit.py
+0ee228020c4c12002e16e2271bbc07ff8a502262519311d74f1bc15cf332ed41  checks/pair_block.py
+43edaf8cd41edb4c05654c4623070980a79ebe8551325313a5685806f3246547  checks/pair_block.out
+    60 .lake/verify-rqbrmbfz/logs/Axioms.log
+  9226 .lake/verify-rqbrmbfz/logs/Audit.log
+  9286 total

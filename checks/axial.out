@@ -1,0 +1,7 @@
+d=1 L=3 m=1 K=0 t=0.49 beta=2.1 h=6.71 N=3 wc=0.94
+ell=-0.62 Z=709.597866654 charge=0.00908364230069 bare_pair=8.53731122152e-05
+absolute errors in traces / Z 5.82064e-19 9.51265e-17 7.33512e-19
+ell=+0.00 Z=708.744854376 charge=0.0090898605297 bare_pair=8.53978895377e-05
+absolute errors in traces / Z 6.41624e-16 3.13293e-17 2.35098e-19
+ell=+0.42 Z=1005.42547978 charge=0.00744890313554 bare_pair=7.83797466714e-05
+absolute errors in traces / Z 4.22157e-19 1.37808e-16 2.78040e-19

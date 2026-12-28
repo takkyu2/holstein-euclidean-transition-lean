@@ -1,0 +1,275 @@
+Start 2026-12-28T10:48:41Z
+Palomar source + metadata + config OK  files=1943 bytes=6199862/524288000
+Lean modules=1675 lines=107437 max_lines=993/10000  Challenge lines=993/1000 bytes=53012/102400
+Proof closure modules=1672 public_theorems=6626 sorry=0 native_decide=0  independent Challenge problem slots=1
+build inputs sha256 1336705f2193de6fba8b3b5b0905520405a266e9f745fc2d0c0db72856e039f9
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+con-ron release v4.37.0-rc2 sha256 ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+{"dependencies": [{"provenance": "allowlisted", "repository": "leanprover-community/mathlib4"}], "source_count": 12, "trust_level": "high", "untrusted_sources": []}
+PASS  challenge imports against the local release tag and pinned manifest closure
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842  pinned packages=9 imports=36
+workers=3 LEAN_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONHASHSEED=0
+Fresh output directory verify-rqbrmbfz
+compiled 10/1676  elapsed_s=8.4
+compiled 20/1676  elapsed_s=18.9
+compiled 30/1676  elapsed_s=28.1
+compiled 40/1676  elapsed_s=37.6
+compiled 50/1676  elapsed_s=49.6
+compiled 60/1676  elapsed_s=58.2
+compiled 70/1676  elapsed_s=66.6
+compiled 80/1676  elapsed_s=74.6
+compiled 90/1676  elapsed_s=81.6
+compiled 100/1676  elapsed_s=87.8
+compiled 110/1676  elapsed_s=94.3
+compiled 120/1676  elapsed_s=101.9
+compiled 130/1676  elapsed_s=107.8
+compiled 140/1676  elapsed_s=113.7
+compiled 150/1676  elapsed_s=119.4
+compiled 160/1676  elapsed_s=124.5
+compiled 170/1676  elapsed_s=130.4
+compiled 180/1676  elapsed_s=135.9
+compiled 190/1676  elapsed_s=142.7
+compiled 200/1676  elapsed_s=147.6
+compiled 210/1676  elapsed_s=153.2
+compiled 220/1676  elapsed_s=158.6
+compiled 230/1676  elapsed_s=165.7
+compiled 240/1676  elapsed_s=174.6
+compiled 250/1676  elapsed_s=183.8
+compiled 260/1676  elapsed_s=192.2
+compiled 270/1676  elapsed_s=208.7
+compiled 280/1676  elapsed_s=234.1
+compiled 290/1676  elapsed_s=246.1
+compiled 300/1676  elapsed_s=251.8
+compiled 310/1676  elapsed_s=258.2
+compiled 320/1676  elapsed_s=266.1
+compiled 330/1676  elapsed_s=272.2
+compiled 340/1676  elapsed_s=281.3
+compiled 350/1676  elapsed_s=290.3
+compiled 360/1676  elapsed_s=295.3
+compiled 370/1676  elapsed_s=301.0
+compiled 380/1676  elapsed_s=306.7
+compiled 390/1676  elapsed_s=313.6
+compiled 400/1676  elapsed_s=325.2
+compiled 410/1676  elapsed_s=343.5
+compiled 420/1676  elapsed_s=357.4
+compiled 430/1676  elapsed_s=371.3
+compiled 440/1676  elapsed_s=387.8
+compiled 450/1676  elapsed_s=403.9
+compiled 460/1676  elapsed_s=419.4
+compiled 470/1676  elapsed_s=434.1
+compiled 480/1676  elapsed_s=441.4
+compiled 490/1676  elapsed_s=450.8
+compiled 500/1676  elapsed_s=465.5
+compiled 510/1676  elapsed_s=480.6
+compiled 520/1676  elapsed_s=489.5
+compiled 530/1676  elapsed_s=495.4
+compiled 540/1676  elapsed_s=504.4
+compiled 550/1676  elapsed_s=517.7
+compiled 560/1676  elapsed_s=527.3
+compiled 570/1676  elapsed_s=533.7
+compiled 580/1676  elapsed_s=540.9
+compiled 590/1676  elapsed_s=549.7
+compiled 600/1676  elapsed_s=555.0
+compiled 610/1676  elapsed_s=560.9
+compiled 620/1676  elapsed_s=566.6
+compiled 630/1676  elapsed_s=572.2
+compiled 640/1676  elapsed_s=578.1
+compiled 650/1676  elapsed_s=583.8
+compiled 660/1676  elapsed_s=589.1
+compiled 670/1676  elapsed_s=595.8
+compiled 680/1676  elapsed_s=602.1
+compiled 690/1676  elapsed_s=609.7
+compiled 700/1676  elapsed_s=615.4
+compiled 710/1676  elapsed_s=621.4
+compiled 720/1676  elapsed_s=628.8
+compiled 730/1676  elapsed_s=634.9
+compiled 740/1676  elapsed_s=640.0
+compiled 750/1676  elapsed_s=647.7
+compiled 760/1676  elapsed_s=660.7
+compiled 770/1676  elapsed_s=676.0
+compiled 780/1676  elapsed_s=691.4
+compiled 790/1676  elapsed_s=707.4
+compiled 800/1676  elapsed_s=722.7
+compiled 810/1676  elapsed_s=736.5
+compiled 820/1676  elapsed_s=751.1
+compiled 830/1676  elapsed_s=767.1
+compiled 840/1676  elapsed_s=783.0
+compiled 850/1676  elapsed_s=798.9
+compiled 860/1676  elapsed_s=811.4
+compiled 870/1676  elapsed_s=830.2
+compiled 880/1676  elapsed_s=841.9
+compiled 890/1676  elapsed_s=850.4
+compiled 900/1676  elapsed_s=859.0
+compiled 910/1676  elapsed_s=869.6
+compiled 920/1676  elapsed_s=884.7
+compiled 930/1676  elapsed_s=899.2
+compiled 940/1676  elapsed_s=905.4
+compiled 950/1676  elapsed_s=911.1
+compiled 960/1676  elapsed_s=917.2
+compiled 970/1676  elapsed_s=924.8
+compiled 980/1676  elapsed_s=935.0
+compiled 990/1676  elapsed_s=943.1
+compiled 1000/1676  elapsed_s=949.2
+compiled 1010/1676  elapsed_s=955.6
+compiled 1020/1676  elapsed_s=960.3
+compiled 1030/1676  elapsed_s=966.1
+compiled 1040/1676  elapsed_s=972.0
+compiled 1050/1676  elapsed_s=978.4
+compiled 1060/1676  elapsed_s=984.1
+compiled 1070/1676  elapsed_s=989.4
+compiled 1080/1676  elapsed_s=995.7
+compiled 1090/1676  elapsed_s=1000.8
+compiled 1100/1676  elapsed_s=1006.8
+compiled 1110/1676  elapsed_s=1011.6
+compiled 1120/1676  elapsed_s=1017.5
+compiled 1130/1676  elapsed_s=1023.6
+compiled 1140/1676  elapsed_s=1028.8
+compiled 1150/1676  elapsed_s=1035.3
+compiled 1160/1676  elapsed_s=1040.9
+compiled 1170/1676  elapsed_s=1046.8
+compiled 1180/1676  elapsed_s=1052.6
+compiled 1190/1676  elapsed_s=1058.4
+compiled 1200/1676  elapsed_s=1064.3
+compiled 1210/1676  elapsed_s=1069.8
+compiled 1220/1676  elapsed_s=1076.5
+compiled 1230/1676  elapsed_s=1082.1
+compiled 1240/1676  elapsed_s=1088.7
+compiled 1250/1676  elapsed_s=1095.8
+compiled 1260/1676  elapsed_s=1101.7
+compiled 1270/1676  elapsed_s=1107.8
+compiled 1280/1676  elapsed_s=1113.3
+compiled 1290/1676  elapsed_s=1119.6
+compiled 1300/1676  elapsed_s=1130.4
+compiled 1310/1676  elapsed_s=1138.6
+compiled 1320/1676  elapsed_s=1149.8
+compiled 1330/1676  elapsed_s=1158.0
+compiled 1340/1676  elapsed_s=1164.0
+compiled 1350/1676  elapsed_s=1170.7
+compiled 1360/1676  elapsed_s=1176.3
+compiled 1370/1676  elapsed_s=1182.1
+compiled 1380/1676  elapsed_s=1188.0
+compiled 1390/1676  elapsed_s=1194.1
+compiled 1400/1676  elapsed_s=1200.7
+compiled 1410/1676  elapsed_s=1206.3
+compiled 1420/1676  elapsed_s=1212.6
+compiled 1430/1676  elapsed_s=1219.0
+compiled 1440/1676  elapsed_s=1224.4
+compiled 1450/1676  elapsed_s=1231.3
+compiled 1460/1676  elapsed_s=1238.1
+compiled 1470/1676  elapsed_s=1243.6
+compiled 1480/1676  elapsed_s=1251.6
+compiled 1490/1676  elapsed_s=1258.7
+compiled 1500/1676  elapsed_s=1265.4
+compiled 1510/1676  elapsed_s=1271.0
+compiled 1520/1676  elapsed_s=1278.0
+compiled 1530/1676  elapsed_s=1283.7
+compiled 1540/1676  elapsed_s=1289.5
+compiled 1550/1676  elapsed_s=1295.5
+compiled 1560/1676  elapsed_s=1301.7
+compiled 1570/1676  elapsed_s=1308.4
+compiled 1580/1676  elapsed_s=1316.9
+compiled 1590/1676  elapsed_s=1329.7
+compiled 1600/1676  elapsed_s=1340.4
+compiled 1610/1676  elapsed_s=1356.4
+compiled 1620/1676  elapsed_s=1367.3
+compiled 1630/1676  elapsed_s=1381.2
+compiled 1640/1676  elapsed_s=1395.7
+compiled 1650/1676  elapsed_s=1403.5
+compiled 1660/1676  elapsed_s=1415.2
+compiled 1670/1676  elapsed_s=1424.5
+compiled 1676/1676  elapsed_s=1445.1
+build elapsed_s=1445.10  includes both audit modules
+build max_process_rss_KiB=2095816  workers_times_max_KiB=6287448
+'HH.microscopic_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.lattice_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Spectrum.complete_gibbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Heat.thermal_validity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Heat.finite_thermodynamics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Cell.unit_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.jump_error_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.Gap.error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.crystal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.thermodynamic_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.phase_length' depends on axioms: [propext, Quot.sound]
+'HH.Seam.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Seam.rep_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Seam.gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Shard.periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Prism.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Bough.mild' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Bough.faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.direct_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.direct_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Lens.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Lens.site_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Vacancy.doped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Lens.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Lens.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.covered_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.Window.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.pinning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Ward.polar_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.Wide.polarized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.wave_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.low_waves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.high_waves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.Rounding.located' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.Corner.singular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.exclusive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.unique_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Kubo.both_static' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Kubo.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.static_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.axis_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.distance_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.trace_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.short_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.short_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.bounded_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.rising_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.rising_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.rising_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.bulk_static' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.plane_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.uniform_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.separating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Z8.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Certify.operators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Certify.flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Certify.tori' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.Certify.transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HH.euclidean_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS  #print axioms checked on 9286 named declarations
+isolated artifacts sha256 7f0f0840894693d7c9452a0a8fe7e6402ae5f0fbed1a0933c8828d26a3dc1a46
+build pass elapsed_s=1448.83 max_process_rss_KiB=2095816 exit=0
+Build hashes match  export targets=34  con-ron sha256=ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de
+Exporting Challenge
+export elapsed_s=12.08 max_process_rss_KiB=3382640 exit=0
+  3266248 176591460 Challenge.ndjson
+47e52fadb374601e695f662a94d4a9fdf31cac2a15e928a1f0c0e674c2837e36  Challenge.ndjson
+Exporting Solution
+export elapsed_s=38.90 max_process_rss_KiB=4086480 exit=0
+ 11690879 625575214 Solution.ndjson
+b8d421ffff8edd01c7bb5e3c79ffdae418acf2d556c3a6fb6132d4c04f3ad68c  Solution.ndjson
+Comparing declarations, running con-ron --jobs=2 --verified and Lean default
+Running con-ron kernel on solution
+con-ron: accepted 67647 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+comparator elapsed_s=193.01 max_process_rss_KiB=1161996 exit=0
+PASS  both kernels accepted the same unchanged solution export
+Finish 2026-12-28T11:16:58Z
+PASS  source checks, fresh build, axiom audit and both kernel checks
+overall elapsed_s=1697.51 user_s=2429.26 system_s=748.42 max_process_rss_KiB=4086480 exit=0

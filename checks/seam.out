@@ -1,0 +1,16 @@
+d=2 L=600 crossed=0 size_to_levels={1: 600}
+d=2 L=601 crossed=4 size_to_levels={1: 595, 2: 2, 4: 4}
+d=2 L=602 crossed=0 size_to_levels={1: 602}
+d=2 L=603 crossed=4 size_to_levels={1: 597, 2: 2, 4: 4}
+d=2 L=997 crossed=4 size_to_levels={1: 991, 2: 2, 4: 4}
+d=2 L=1024 crossed=0 size_to_levels={1: 1024}
+d=2 L=10001 crossed=4 size_to_levels={1: 9995, 2: 2, 4: 4}
+d=3 L=600 crossed=0 size_to_levels={1: 600}
+d=3 L=601 crossed=11 size_to_levels={1: 587, 2: 2, 4: 4, 8: 8}
+d=3 L=602 crossed=0 size_to_levels={1: 602}
+d=3 L=603 crossed=11 size_to_levels={1: 589, 2: 2, 4: 4, 8: 8}
+d=3 L=997 crossed=11 size_to_levels={1: 983, 2: 2, 4: 4, 8: 8}
+d=3 L=1024 crossed=0 size_to_levels={1: 1024}
+d=3 L=10001 crossed=11 size_to_levels={1: 9987, 2: 2, 4: 4, 8: 8}
+d=2 L=601 coordinate_parity=monochromatic_square
+PASS exact edge coefficients, forest, band separation and safe representatives

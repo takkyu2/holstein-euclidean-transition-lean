@@ -1,0 +1,11 @@
+{
+  "inputs": "1336705f2193de6fba8b3b5b0905520405a266e9f745fc2d0c0db72856e039f9",
+  "artifacts": "7f0f0840894693d7c9452a0a8fe7e6402ae5f0fbed1a0933c8828d26a3dc1a46",
+  "directory": "compare.nBAU5uan",
+  "hashes": {
+    "Challenge.ndjson": "47e52fadb374601e695f662a94d4a9fdf31cac2a15e928a1f0c0e674c2837e36",
+    "Solution.ndjson": "b8d421ffff8edd01c7bb5e3c79ffdae418acf2d556c3a6fb6132d4c04f3ad68c"
+  },
+  "log": "373d0bb2665a37c51661e84297d448d847325acd89cf423ff99ab477254935e5",
+  "checker": "ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de"
+}

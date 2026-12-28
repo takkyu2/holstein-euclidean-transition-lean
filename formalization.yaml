@@ -1,0 +1,277 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Direct First-Order Transition from Charge-Density-Wave Order to Pairing in Finite-Frequency Hubbard–Holstein Models on Decorated Lattices",
+    "description": "We formalize a direct first-order transition between checkerboard charge-density-wave (CDW) order and electronic pairing order in two- and three-dimensional finite-frequency Hubbard–Holstein models on periodic decorated Euclidean tori (ℤ/Lℤ)^d × ℤ₂ × ℤ_m (d ∈ {2, 3}, V = 2 m L^d sites, regular bipartite vertex-transitive degree m + 2d). Each site carries one spinful electronic orbital and one untruncated quantum harmonic oscillator with repulsive on-site Hubbard interaction U = 1, phonon frequency ω = 1, and linear electron–phonon coupling g = 1, coupled by a single common positive one-electron hopping amplitude t > 0 on every bond, with no auxiliary sites, no external magnetic flux, and no intersite density–density interactions. Fixing all microscopic parameters (dimension d ∈ {2, 3}, dimensionless inverse temperature scale c, finite unit-cell size m, positive hopping t, and fixed positive temperature β = c / (m C_- t²) ≥ 2 with C_- = e⁻²(1 - e⁻²)/2 and Δ = e²) and varying only the chemical potential μ = m C_- t² h, we prove in the single target theorem HH.euclidean_transition: (1) Full-Fock microscopic foundations (Microscopic, LatticeCAR, Variational, WaveOrder, FarOrder, Heat.ThermalValidity, Heat.FiniteThermodynamics, Spectrum.CompleteGibbs, Euclidean.Operators, Euclidean.Tori): exact displaced oscillator algebra, canonical anticommutation relations, spectral reconstruction in the untruncated Fock space, cutoff-removed free energy and real-analytic Peierls flux responses on every integer torus L ≥ 3, exact half filling at μ = 0, and strict monotonicity of finite-volume electron density. (2) Unique pressure corner and density jump (CornerAt, Doped): the infinite-volume grand-canonical pressure P(μ) = lim_{L→∞} P_L(μ) (over all integer periods L ≥ 3, removing the phonon cutoff K → ∞ at each fixed torus before taking L → ∞) is even and convex with a unique non-differentiable corner μ_* = m C_- t² h_tr (h_tr ∈ (√(Δ² - 1), Δ - 1/32)) where the electron density per site jumps from a = 1 + P'_-(μ_*) ∈ [1, 1.001) to b = 1 + P'_+(μ_*) ∈ (1.799, 1.901) by at least b - a ≥ 799/1000, approaching √(Δ² - 1)/(Δ + 1) as c → ∞, while finite-volume inverse densities on every compact subinterval of (a, b) collapse uniformly to μ_* with diverging compressibility and band saturation is uniformly excluded on (h_tr, Δ - 1/32]. (3) Full-interval checkerboard order vs pairing order meeting at the same corner μ_* (Checkerboard, Coherent, TraceControl, UniformPlane, UniqueBoundary, over all sufficiently large integer side lengths L = n + 600 including odd periods): for every h ∈ [0, h_tr) (including half filling), staggered charge (C_{xy} ≥ 6/25) and staggered oscillator displacement (⟨X²⟩ ≥ 2/5) exhibit long-range order, bare on-site pair correlations decay exponentially (|G_{xy}| ≤ e^{-r/4} and sitewise |M_{ij}| ≤ A_{m,t} e^{-r/4}), winding and long-wavelength transverse stiffnesses vanish (with O(k² + e^{-L/32}) rate on transverse cosines), and both the uniform pair structure factor S_L and static pair susceptibility χ_L remain bounded. For every h ∈ (h_tr, Δ - 1/32], staggered charge decays exponentially (|C_{xy}| ≤ 3 e^{-r/4}), winding and all static transverse stiffnesses are bounded below by m C_- t² / 6, and sitewise pair correlations agree across orbitals up to A_{m,t} e^{-r/4}; in 3D bare electronic pairs exhibit off-diagonal long-range order (G_{xy} ≥ B/2, ⟨D†D⟩ ≥ B/4, sitewise M_{ij} ≥ B/4 at large separation, macroscopic eigenvalue ≥ V B/4, and extensive susceptibility χ_L ≥ β V B/8 with B = (e⁻²/6)²); in 2D bare pair correlations obey two-sided algebraic bounds ((B/8)(1 + r)^{-1/1024} ≤ G_{xy} ≤ e^ν(1 + r)^{-ν} for r ≥ 10⁴ and sitewise (B/16)(1 + r)^{-1/1024} ≤ M_{ij} ≤ e^ν(1 + r)^{-ν} with ν = (2 + 2048 β t m)⁻¹ > 0), the condensate fraction vanishes uniformly over all μ and L ≥ 3 including nonuniform modes (0 ≤ M ≤ 32 V e^ν(1 + L)^{-ν} I), and χ_L diverges subextensively with χ_L / (β S_L) → 1 while χ_L / (β V) → 0 uniformly in μ. All three criteria—the skipped-density pin, the phase/stiffness boundary, and the bounded-vs-divergent static pair susceptibility boundary—uniquely identify the identical transition field h_tr. The target HH.euclidean_transition is proved in Lean 4.36.0 using only Lean's three standard axioms and is verified on Linux by both Lean's default kernel and con-ron.",
+    "authors": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "responsible_maintainers": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "license": "Apache-2.0"
+  },
+  "repository": {
+    "role": "substantive-development"
+  },
+  "sources": [
+    {
+      "title": "Direct First-Order Transition from Charge-Density-Wave Order to Pairing in Finite-Frequency Hubbard–Holstein Models on Decorated Lattices",
+      "authors": [
+        {
+          "name": "Kou Misaki",
+          "github": "takkyu2",
+          "orcid": "0009-0002-7439-7066"
+        }
+      ],
+      "type": "original-proof",
+      "relationship": "other",
+      "note": "Self-contained formal proof in Lean 4.36.0 establishing a direct first-order transition between checkerboard CDW/displacement order and pairing order (3D ODLRO and 2D algebraic BKT-type pairing with zero condensate fraction and subextensively divergent static pair susceptibility) at fixed positive temperature, fixed finite unit cell, and uniform positive one-electron hopping in two- and three-dimensional finite-frequency Hubbard–Holstein models (U = g = ω = 1). See docs/Proof.md and docs/Modules.md."
+    },
+    {
+      "title": "Studies of polaron motion: Part I. The molecular-crystal model",
+      "authors": [
+        {
+          "name": "T. Holstein"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1016/0003-4916(59)90002-8",
+      "location": "Annals of Physics 8, 325–342 (1959)",
+      "note": "Foundational lattice electron–phonon model with one local optical oscillator per site. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Kinetic Theory of Semiconductors with Low Mobility",
+      "authors": [
+        {
+          "name": "I. G. Lang"
+        },
+        {
+          "name": "Yu. A. Firsov"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "location": "Soviet Physics JETP 16, 1301–1312 (1963)",
+      "note": "Background reference for the charge-conditional displaced oscillator basis. All displaced-basis identities, orthogonality relations, and bare pair overlaps are proved directly in Lean."
+    },
+    {
+      "title": "Phase diagrams of classical lattice systems",
+      "authors": [
+        {
+          "name": "S. A. Pirogov"
+        },
+        {
+          "name": "Ya. G. Sinai"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/BF01040127",
+      "location": "Theoretical and Mathematical Physics 25, 1185–1192 (1975); continuation 26, 39–49 (1976)",
+      "note": "Foundational contour theory of first-order phase coexistence at low temperatures. Here all regional pressure comparisons and contour bounds with integrated angles are proved directly in Lean."
+    },
+    {
+      "title": "The Kosterlitz–Thouless transition in two-dimensional Abelian spin systems and the Coulomb gas",
+      "authors": [
+        {
+          "name": "J. Fröhlich"
+        },
+        {
+          "name": "T. Spencer"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/BF01208273",
+      "location": "Communications in Mathematical Physics 81, 527–602 (1981)",
+      "note": "Foundational multiscale analysis of algebraic correlations in two-dimensional U(1) systems. Here the positive cosine lift, multiscale sign elimination, winding sectors, and relative 2D dipole bounds are proved directly in Lean."
+    },
+    {
+      "title": "Decay of Superconducting and Magnetic Correlations in One- and Two-Dimensional Hubbard Models",
+      "authors": [
+        {
+          "name": "Tohru Koma"
+        },
+        {
+          "name": "Hal Tasaki"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevLett.68.3248",
+      "location": "Physical Review Letters 68, 3248–3251 (1992); arXiv:cond-mat/9709068",
+      "note": "Background reference for power-law upper bounds ruling out 2D pair condensation via charge-conjugation estimates. Here the cutoff-uniform 2D Hubbard–Holstein upper bound is proved directly in Lean."
+    },
+    {
+      "title": "Ground state of a general electron-phonon Hamiltonian is a spin singlet",
+      "authors": [
+        {
+          "name": "J. K. Freericks"
+        },
+        {
+          "name": "Elliott H. Lieb"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.51.2812",
+      "location": "Physical Review B 51, 2812–2821 (1995)",
+      "note": "Background rigorous reference for finite-volume electron–phonon ground states. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Strong-coupling expansions for the anharmonic Holstein model and for the Holstein-Hubbard model",
+      "authors": [
+        {
+          "name": "J. K. Freericks"
+        },
+        {
+          "name": "G. D. Mahan"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.54.9372",
+      "location": "Physical Review B 54, 9372–9384 (1996); arXiv:cond-mat/9604006",
+      "note": "Background strong-coupling pseudospin expansion separating virtual pair transfer and diagonal charge repulsion in the Hubbard–Holstein model."
+    },
+    {
+      "title": "Low-temperature phase diagrams of quantum lattice systems. I. Stability for quantum perturbations of classical systems with finitely-many ground states",
+      "authors": [
+        {
+          "name": "Nilanjana Datta"
+        },
+        {
+          "name": "Roberto Fernández"
+        },
+        {
+          "name": "Jürg Fröhlich"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/BF02179651",
+      "location": "Journal of Statistical Physics 84, 455–534 (1996)",
+      "note": "Background reference for quantum Pirogov–Sinai phase diagrams (see also Effective Hamiltonians and Phase Diagrams for Tight-Binding Models, J. Stat. Phys. 96, 545–611, 1999). No theorem from this paper is assumed."
+    },
+    {
+      "title": "Long-Range Charge Order in the Extended Holstein–Hubbard Model",
+      "authors": [
+        {
+          "name": "Tadahiro Miyao"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/s10955-016-1617-6",
+      "location": "Journal of Statistical Physics 165, 225–245 (2016); arXiv:1601.00765",
+      "note": "Rigorous 3D half-filled CDW order in the extended Holstein–Hubbard model with nearest-neighbor Coulomb repulsion V, providing context for the purely on-site interaction setting treated here in both 2D and 3D."
+    },
+    {
+      "title": "Strong Coupling Limit of the Holstein-Hubbard Model",
+      "authors": [
+        {
+          "name": "Zhaoyu Han"
+        },
+        {
+          "name": "Steven A. Kivelson"
+        },
+        {
+          "name": "Hong Yao"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevLett.125.167001",
+      "location": "Physical Review Letters 125, 167001 (2020); arXiv:2006.16253",
+      "note": "Background strong-coupling effective hard-core pair hopping and repulsion model in the Hubbard–Holstein system."
+    },
+    {
+      "title": "Superconductivity and charge density wave order in the two-dimensional Holstein model",
+      "authors": [
+        {
+          "name": "Owen Bradley"
+        },
+        {
+          "name": "George G. Batrouni"
+        },
+        {
+          "name": "Richard T. Scalettar"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.103.235104",
+      "location": "Physical Review B 103, 235104 (2021); arXiv:2011.11703",
+      "note": "Background numerical QMC study of CDW and pairing competition in the 2D Holstein model; their lattice and parameters differ from those proved here."
+    }
+  ],
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.supr-con",
+      "cond-mat.str-el"
+    ],
+    "msc2020": [
+      "82B10",
+      "82B20",
+      "82B26",
+      "82D55"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex",
+        "tool_setup": "OpenAI Codex with Lean 4.36.0 and Mathlib v4.36.0. The agent designed and implemented the formal proofs, independent finite diagnostics, verification scripts, and documentation.",
+        "prompting_notes": "The author specified the finite-frequency Hubbard–Holstein periodic decorated Euclidean lattice models (U = g = ω = 1, uniform positive hopping t > 0), untruncated Fock-space observables, direct first-order CDW-to-pairing transition targets in 2D and 3D (pressure corner, staggered charge/displacement order, 3D bare pair ODLRO, 2D two-sided algebraic pair bounds with zero condensate fraction, winding and transverse stiffnesses, and static pair susceptibility separation), and verification constraints (zero sorryAx in proofs, standard three axioms only, and dual-kernel comparison via Lean and con-ron)."
+      }
+    ]
+  },
+  "status": {
+    "scope": "The single comparison target HH.euclidean_transition in Solution.lean and its complete 1,672-module proof closure (Solution.lean and all 1,671 Holstein/ modules) are proved, with no proof module importing Challenge.lean. Challenge.lean contains one intentional sorry slot on HH.euclidean_transition and never enters the solution dependency graph. Axioms.lean and checks/corner.lean are standalone audit files outside the proof closure.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {
+        "declaration": "HH.euclidean_transition",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      }
+    ]
+  },
+  "fidelity": {
+    "divergences": "The periodic Euclidean lattices (ℤ/Lℤ)^d × ℤ₂ × ℤ_m (d ∈ {2, 3}) have a fixed finite decorated unit cell of 2m electronic sites (two sublattices connected internally by K_{m,m} and between neighboring cells by matched-index intercell bonds) and uniform vertex-transitive degree m + 2d, beyond the undecorated one-site square and simple cubic lattices. The on-site Hamiltonian sets U = g = ω = 1 with an additive constant 3/4 per site so that empty and doubly occupied displaced atomic vacua have energy zero (verified in Microscopic via atomicAction); the chemical potential μ couples to excess charge Q_i = n_{i↑} + n_{i↓} - 1, so physical electron density per site is 1 + meanCharge (hence a, b in Corner/Gap denote electron density per site while the pressure derivatives are a - 1 and b - 1). In Challenge.lean, HH.J denotes the dimensionless virtual pair-transfer constant C_- = e⁻²(1 - e⁻²)/2, and Euclidean.scale m t = m C_- t² is the effective energy scale λ = m J_eff; inverse temperature is β = c / λ and chemical potential is μ = λ h. Peierls bond phases A_e in peierls/attach are measured in pair units, so each directed single-electron hop carries phase exp(±i s A_e / 2), verified by Operators and FluxLaw. Every use of Lean/Mathlib totalized operations (tsum in pairW/electronOp/dressed, sInf in groundE, sSup in Heat.partition/canonZ, limUnder in chargeOrder/pairOrder/staggered/pairing/displacement/crystalZ/physical, deriv in curvature/response, division in ratio, and Lebesgue integral in susceptibility) is backed by explicit convergence, summability, differentiability, positive-intensity (in Quiet and WaveTest), integrability, or spectral-expansion guarantees inside Microscopic, Variational, WaveOrder, Heat.ThermalValidity, Heat.FiniteThermodynamics, Spectrum.CompleteGibbs, Euclidean.Operators, Euclidean.Tori, Euclidean.FluxLaw, Euclidean.TraceControl, and Euclidean.Direct; in particular, Euclidean.frame uses Classical.choose on Resolves A U, and Operators proves both existence and complete eigenbasis independence of kernel and traceSum for every symmetric matrix A. The order of limits removes the oscillator cutoff K → ∞ at each fixed finite torus first, then takes L → ∞ at fixed finite m, t, β; the thermodynamic pressure limit (CornerAt, Doped) runs over all integer side lengths L = n + 3 ≥ 3, while the phase-order, susceptibility, and stiffness predicates (Checkerboard, Coherent, UniqueBoundary) run over all sufficiently large integer side lengths L = phaseIndex n + 3 = n + 600 (including odd periods), with the volume threshold allowed to depend on the fixed field h. In Floor, for every sufficiently large minimum cell separation r there is a single volume threshold above which the sitewise pair lower bound holds for all site pairs with sep i j ≥ r. The existence quantifiers in Direct provide asymptotic existence for sufficiently large c, then sufficiently large finite m, then sufficiently small positive t, without explicit practical thresholds. Explicit non-claims: no extension to undecorated one-site square or simple cubic lattices, no classification of pure states or mixing ratio at the coexistence corner μ_*, no differentiability claim at fields other than non-differentiability at μ_*, no sharp or optimal 2D correlation exponent (the lower bound uses 1/1024 and the upper bound uses ν = (2 + 2048 β t m)⁻¹), no universal stiffness jump, and no temperature-driven BKT transition uniqueness. Independent Python finite diagnostics in checks/ lie outside comparator.json."
+  },
+  "review": {
+    "status": "self-assessed",
+    "notes": "Verified on an x86-64 Linux host via scripts/verify.sh (a single clean 3-worker isolated build of Challenge, Solution, all 1,671 Holstein/ modules, Axioms, checks.corner, and a 9,286-declaration axiom audit, followed by dual-kernel comparison via scripts/compare.sh with both con-ron --jobs=2 --verified [67,647 accepted declarations] and Lean's default kernel; total wall time 1,697.51 s, exit status 0), supplemented by direct structural audit of the exported NDJSON terms (checks/export_audit.py: 15,028 matching expression pairs). Standalone packaging removed internal draft manuscript outputs and development notes, cleaned comments in fourteen Lean files (with 100% byte-identical non-comment Lean code and exact physical line counts verified across all 1,675 Lean files), and added English documentation, Palomar v0.4 metadata, and offline static checker scripts/check.py. These checks constitute a local self-assessment rather than independent peer review or hosted Palomar certification. See docs/Verification.md for full records."
+  },
+  "alignment": {
+    "targets": [
+      "HH.euclidean_transition"
+    ]
+  }
+}

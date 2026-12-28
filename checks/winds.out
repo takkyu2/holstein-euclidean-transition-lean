@@ -1,0 +1,9 @@
+seed 629288 python 3.12.3 numpy 1.26.4
+d 2 L 3 max errors field,Gram,representative,angle 6.7654e-17 8.8664e-17 5.3175e-15 2.9976e-15
+negative control dropping harmonic part, max error 3.6056e+00
+d 2 L 6 max errors field,Gram,representative,angle 2.6368e-16 4.4409e-16 1.7976e-14 3.9812e-15
+negative control dropping harmonic part, max error 4.2426e+00
+d 3 L 3 max errors field,Gram,representative,angle 2.7756e-16 8.8818e-16 1.3538e-14 9.3814e-15
+negative control dropping harmonic part, max error 9.0000e+00
+d 3 L 4 max errors field,Gram,representative,angle 3.8858e-16 1.3919e-15 4.4679e-14 6.5503e-15
+negative control dropping harmonic part, max error 1.0392e+01

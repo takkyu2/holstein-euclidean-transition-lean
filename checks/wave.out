@@ -1,0 +1,11 @@
+seed 727418 python 3.12.3 numpy 1.26.4
+dimension 12 inner rank 4 outer rank 3 trials 128
+max Hessian difference 2.44249065e-15, log determinant difference 7.10542736e-15
+max eigenvalue deviation 0.0357476905, mixed difference / bound 0.412181455
+d 2 L 22 r 1 inner max -46 outer max 49 bounds -32 160
+d 2 L 38 r 2 inner max -190 outer max 337 bounds -128 640
+d 2 L 54 r 3 inner max -430 outer max 881 bounds -288 1440
+d 3 L 22 r 1 inner max -42 outer max 50 bounds -32 160
+d 3 L 38 r 2 inner max -174 outer max 338 bounds -128 640
+d 3 L 54 r 3 inner max -394 outer max 882 bounds -288 1440
+PASS

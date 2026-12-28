@@ -1,0 +1,13 @@
+L=3 m=1 K=0 t=0.28 beta=2.75 sector_dim=324 Z=52.4522427085 bare=1.54082297147e-07
+scale=0.00063332827 amplification=1.00087836 relative_error=4.1009e-16 top_sym_shift=1.09178e-07 upper=1.89937e-05
+scale=0.05 amplification=1.07177346 relative_error=1.8226e-16 top_sym_shift=0.000680551 upper=0.118384
+scale=0.4 amplification=1.74110113 relative_error=4.5566e-16 top_sym_shift=0.0438306 upper=7.57655
+scale=-0.7 amplification=0.378929142 relative_error=2.7339e-16 top_sym_shift=0.136012 upper=23.2032
+L=  3 shell_cost=0.61497986 cost/(1+log(1+radius))=0.3632170
+L=  4 shell_cost=1.24628336 cost/(1+log(1+radius))=0.5938607
+L=  5 shell_cost=1.24628336 cost/(1+log(1+radius))=0.5938607
+L=  8 shell_cost=2.22209928 cost/(1+log(1+radius))=0.8515624
+L=  9 shell_cost=2.22209928 cost/(1+log(1+radius))=0.8515624
+L= 16 shell_cost=3.50267270 cost/(1+log(1+radius))=1.0955354
+L=257 shell_cost=10.05570354 cost/(1+log(1+radius))=1.7160453
+L=512 shell_cost=11.81033951 cost/(1+log(1+radius))=1.8033596

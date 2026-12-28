@@ -1,0 +1,14 @@
+numpy 1.26.4 angles=128 Fourier=64 series_terms=121
+L=5 r=2 k= 4 vacant=None Z=0.000791824112541 cos=0.844419108009 stiffness=3.54157608738 error=4.11e-16
+L=5 r=2 k= 4 vacant=0    Z=0.001836104965 cos=0.643904027727 stiffness=8.36697618717e-17 error=3.54e-16
+L=5 r=2 k= 4 vacant=3    Z=0.001836104965 cos=0.745671299751 stiffness=2.32370002891e-17 error=9.45e-16
+L=5 r=2 k=12 vacant=None Z=8.14239995526e-05 cos=0.949535317799 stiffness=11.5853701625 error=1.07e-15
+L=5 r=2 k=12 vacant=0    Z=0.000183739786776 cos=0.87751583995 stiffness=5.19363361557e-16 error=5.19e-16
+L=5 r=2 k=12 vacant=3    Z=0.000183739786776 cos=0.916579155397 stiffness=6.75231663257e-16 error=1.11e-15
+L=5 r=2 k=24 vacant=None Z=2.00026611866e-05 cos=0.974890178804 stiffness=23.5930305123 error=2.2e-15
+L=5 r=2 k=24 vacant=0    Z=4.49223887457e-05 cos=0.938141128172 stiffness=1.31449924438e-15 error=1.31e-15
+L=5 r=2 k=24 vacant=3    Z=4.49223887457e-05 cos=0.958323454123 stiffness=1.75991520862e-15 error=1.76e-15
+k 8.0 vacant mass relative error 2.22e-16
+k 27.0 vacant mass relative error 2.22e-16
+k 256.0 vacant mass relative error 4.44e-16
+k 4096.0 vacant mass relative error 8.66e-15

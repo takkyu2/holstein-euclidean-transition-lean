@@ -1,0 +1,4 @@
+cycle=7 p=1/11 scale=1/5000 exact rational arithmetic, no random input
+spin configurations and active sets 16384
+positive weights, exact reconstruction and all subset bounds passed
+disconnected cases 1536 sum of signed marginal 0

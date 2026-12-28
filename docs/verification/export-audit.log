@@ -1,0 +1,58 @@
+Challenge.ndjson 47e52fadb374601e695f662a94d4a9fdf31cac2a15e928a1f0c0e674c2837e36
+declaration records 32623 {'axiom': 4, 'def': 7697, 'inductive': 824, 'opaque': 2, 'quot': 4, 'thm': 24092}
+axiom records Classical.choice Quot.sound propext sorryAx
+Solution.ndjson b8d421ffff8edd01c7bb5e3c79ffdae418acf2d556c3a6fb6132d4c04f3ad68c
+declaration records 67647 {'axiom': 3, 'def': 13149, 'inductive': 1096, 'opaque': 2, 'quot': 4, 'thm': 53393}
+axiom records Classical.choice Quot.sound propext
+problem HH declarations {'def': 279, 'thm': 27}
+matching target types 1  matching auxiliary types and values 305
+expression pairs checked 15028
+problem proof refers to sorryAx, absent from the solution axioms
+shortest HH paths through declaration types or bodies, excluding the proof slot
+HH.euclidean_transition -> HH.Euclidean.Tori -> HH.Euclidean.wire
+HH.euclidean_transition -> HH.Euclidean.Direct -> HH.Euclidean.UniqueBoundary -> HH.Euclidean.field
+HH.euclidean_transition -> HH.Euclidean.Direct -> HH.Euclidean.beta
+HH.euclidean_transition -> HH.Euclidean.Direct -> HH.Euclidean.UniformPlane -> HH.Euclidean.phaseIndex
+HH.euclidean_transition -> HH.Euclidean.Direct -> HH.Euclidean.Selected
+HH.euclidean_transition -> HH.Euclidean.Direct -> HH.Euclidean.CornerAt -> HH.Euclidean.Corner
+HH.euclidean_transition -> HH.Euclidean.Direct -> HH.Euclidean.CornerAt -> HH.Euclidean.Located
+HH.euclidean_transition -> HH.Euclidean.Direct -> HH.Euclidean.Checkerboard -> HH.Euclidean.LeftOrder -> HH.Euclidean.ChargeAt
+HH.euclidean_transition -> HH.Euclidean.Direct -> HH.Euclidean.Checkerboard -> HH.Euclidean.LeftOrder -> HH.Euclidean.LatticeAt
+HH.euclidean_transition -> HH.Euclidean.Direct -> HH.Euclidean.Coherent -> HH.Euclidean.Floor
+HH.euclidean_transition -> HH.Euclidean.Direct -> HH.Euclidean.Coherent -> HH.Euclidean.Flowing
+HH.euclidean_transition -> HH.Euclidean.Direct -> HH.Euclidean.Coherent -> HH.Euclidean.HighWaves
+HH.euclidean_transition -> HH.Euclidean.Tori -> HH.Euclidean.FluxLaw
+HH.euclidean_transition -> HH.Euclidean.Direct -> HH.Euclidean.Coherent -> HH.Euclidean.PowerLaw
+HH.euclidean_transition -> HH.Euclidean.Direct -> HH.Euclidean.Coherent -> HH.Euclidean.Census
+HH.euclidean_transition -> HH.Euclidean.Direct -> HH.Euclidean.UniformPlane -> HH.Euclidean.susceptibility
+HH.euclidean_transition -> HH.Euclidean.Direct -> HH.Euclidean.UniqueBoundary
+HH.euclidean_transition -> HH.Euclidean.Direct -> HH.Euclidean.TraceControl
+HH.euclidean_transition -> HH.Euclidean.Direct -> HH.Euclidean.Checkerboard -> HH.Euclidean.BoundedPair
+HH.euclidean_transition -> HH.Euclidean.Direct -> HH.Euclidean.Coherent -> HH.Euclidean.RisingPair
+HH.euclidean_transition -> HH.Euclidean.Direct -> HH.Euclidean.Coherent -> HH.Euclidean.BulkStatic
+HH.euclidean_transition -> HH.Euclidean.Direct -> HH.Euclidean.UniformPlane
+HH.euclidean_transition -> HH.Microscopic -> HH.atom
+HH.euclidean_transition -> HH.Heat.FiniteThermodynamics -> HH.ham -> HH.kinetic
+HH.euclidean_transition -> HH.LatticeCAR
+HH.euclidean_transition -> HH.Spectrum.CompleteGibbs
+HH.euclidean_transition -> HH.Euclidean.Tori -> HH.Euclidean.FluxLaw -> HH.Euclidean.cutFlux -> HH.Euclidean.peierls
+HH.euclidean_transition -> HH.Euclidean.Tori -> HH.Euclidean.paired -> HH.Euclidean.transferPair
+HH.euclidean_transition -> HH.Euclidean.Direct -> HH.Euclidean.TraceControl -> HH.Euclidean.physical
+PASS exported problem terms match, only the target proof value was excluded
+selected references in solution proof values, relative to HH
+euclidean_transition -> Certify.operators Certify.tori Certify.transition
+Certify.tori -> Z8.crystal Certify.flux
+Certify.transition -> Z8.direct
+Z8.direct -> Z8.selected Z8.CornerAt.pin Z8.Wide.coherent Z8.unique_boundary Z8.bounded_pair Z8.trace_control Z8.uniform_plane
+Z8.CornerAt.pin -> Z8.pinning Z8.Rounding.located Z8.Corner.singular
+Z8.Wide.coherent -> Keel.high Lens.three Drum.lower_pair Lens.two Z8.bulk_static Z8.rising_plane Z8.rising_three
+Drum.lower_pair -> Drum.inside_region Drum.outside
+Drum.inside_region -> Drum.along
+Drum.outside -> Drum.along
+Drum.along -> Drum.bare_bound
+Z8.static_scale -> Kubo.both_static Kubo.uniform
+Z8.bounded_pair -> Z8.short_sum Z8.short_rows
+Z8.trace_control -> Kubo.both_static Kubo.uniform Kubo.remove
+Z8.rising_plane -> Z8.static_scale
+PASS references in solution proof values 36
+elapsed_s=11.06 max_process_rss_KiB=1018360 exit=0

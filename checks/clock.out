@@ -1,0 +1,10 @@
+seed 6087319 trials per n 256
+cell m=1 max identity residual 5.68434e-14 double norm 1.734768426 bound 32
+cell m=2 max identity residual 1.98952e-13 double norm 1.722886741 bound 32
+cell m=3 max identity residual 4.40536e-13 double norm 1.720768963 bound 32
+cell m=4 max identity residual 1.63425e-13 double norm 1.72006596 bound 32
+stress n maxResidual maxHalfRatio maxTimedErr maxErrRatio
+2 3.552714e-15 0.114005 6.629457e-07 8.991297e-08
+5 3.552714e-15 0.04371336 6.981436e-07 9.263625e-08
+24 1.776357e-15 0.01692896 5.782726e-07 3.180157e-08
+64 1.776357e-15 0.01147505 3.219834e-07 3.66727e-08
